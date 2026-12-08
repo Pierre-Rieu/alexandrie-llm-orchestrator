@@ -1,0 +1,4 @@
+workspace_demo/
+demo_facture_pdf/
+*.db
+__pycache__/
